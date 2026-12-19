@@ -1,4 +1,4 @@
-FROM node
+FROM node@sha256:649bf8f021a612ea9e7f65ca019962367d0da8a51eda87f42ea53ccd2f280a5f
 
 ## Create app directory
 WORKDIR /app
